@@ -27,6 +27,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Sales", "Sales", "{A167A590
 EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Shipping", "Shipping", "{E897C52A-E317-4F63-A988-3B8E55F10174}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuildingBlocks", "BuildingBlocks\BuildingBlocks.csproj", "{10F9ABD6-D3D0-4DD6-9F02-D4FF6D5C2EA7}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -57,6 +59,10 @@ Global
 		{F7925357-2A57-4662-BD56-10FF8862E5F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F7925357-2A57-4662-BD56-10FF8862E5F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F7925357-2A57-4662-BD56-10FF8862E5F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{10F9ABD6-D3D0-4DD6-9F02-D4FF6D5C2EA7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10F9ABD6-D3D0-4DD6-9F02-D4FF6D5C2EA7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10F9ABD6-D3D0-4DD6-9F02-D4FF6D5C2EA7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10F9ABD6-D3D0-4DD6-9F02-D4FF6D5C2EA7}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -73,6 +79,7 @@ Global
 		{C3544F76-6B96-4A11-80B4-5185C5069AE9} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{A167A590-0E3B-4164-9E28-B3F3A96FDB13} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{E897C52A-E317-4F63-A988-3B8E55F10174} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{10F9ABD6-D3D0-4DD6-9F02-D4FF6D5C2EA7} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {E54D2732-2D42-4021-ADD9-490E98954C69}
